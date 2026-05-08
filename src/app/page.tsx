@@ -114,7 +114,7 @@ export default function LandingPage() {
           href: "https://wa.me/1234567890",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-repairing-electronic-component_23-2148254086.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-repairing-electronic-component_23-2148254086.jpg?_wi=1"
       imageAlt="samsung phone repair tools"
       mediaAnimation="slide-up"
       avatars={[
@@ -202,7 +202,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/top-view-hands-works-broken-electronic-gadget-fix-it-near-tool-bag-wooden-table-service-shop_346278-1784.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/man-repairing-electronic-component_23-2148254086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-repairing-electronic-component_23-2148254086.jpg?_wi=2",
           imageAlt: "smartphone screen repair",
         },
         {
@@ -226,7 +226,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/young-woman-is-making-photo-her-beautiful-beads-bracelets-via-smartphone_613910-17290.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/young-male-technician-repairing-computer-workshop_23-2147922179.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-male-technician-repairing-computer-workshop_23-2147922179.jpg?_wi=1",
           imageAlt: "smartphone screen repair",
         },
       ]}
@@ -355,7 +355,7 @@ export default function LandingPage() {
           role: "User",
           company: "Tech Enthusiast",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-male-technician-repairing-computer-workshop_23-2147922179.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-male-technician-repairing-computer-workshop_23-2147922179.jpg?_wi=2",
         },
         {
           id: "t2",
